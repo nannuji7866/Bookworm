@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+  <!-- Pinned full background color for maskable support -->
+  <rect width="192" height="192" fill="#202020" />
+  
+  <!-- Smaller scaled group centering safely inside safe zone (70px radius) -->
+  <g transform="translate(16, 16) scale(0.83)">
+    <!-- Golden base background ring -->
+    <circle cx="96" cy="96" r="90" fill="#333333" stroke="#FFD100" stroke-width="4"/>
+    
+    <!-- Shield or Book Icon representing learning luxury -->
+    <g transform="translate(48, 48) scale(0.96)" fill="none" stroke="#FFD100" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M10 25C10 25 35 12 50 25C65 12 90 25 90 25V75C90 75 65 62 50 75C35 62 10 75 10 75V25Z" fill="none" stroke="#FFEE32" stroke-width="5"/>
+      <path d="M50 25V75" stroke="#FFD100" stroke-width="5"/>
+      <path d="M22 88H78" stroke="#FFD100" stroke-width="7"/>
+      <path d="M30 88V75" stroke="#FFD100" stroke-width="5"/>
+      <path d="M70 88V75" stroke="#FFD100" stroke-width="5"/>
+      <path d="M50 88V75" stroke="#FFD100" stroke-width="5"/>
+      <path d="M12 75H88" stroke="#FFEE32" stroke-width="5"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,47 @@
+{
+  "name": "BookWorm Library - Premium Study Space",
+  "short_name": "BookWorm",
+  "description": "24x7 premium study space and study cabin reservations in Sultanpur, Chamba, Himachal Pradesh.",
+  "id": "/",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#202020",
+  "theme_color": "#FFD100",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/icons/icon-192.svg",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-192-maskable.svg",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    },
+    {
+      "src": "/icons/icon-512.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Reserve Screen",
+      "short_name": "Reserve",
+      "description": "Select and book your individual desk study cabin",
+      "url": "/?screen=seats",
+      "icons": [{ "src": "/icons/icon-192.svg", "sizes": "192x192" }]
+    },
+    {
+      "name": "Membership Plans",
+      "short_name": "Plans",
+      "description": "View active daily, weekly and monthly pass pricing",
+      "url": "/?screen=plans",
+      "icons": [{ "src": "/icons/icon-192.svg", "sizes": "192x192" }]
+    }
+  ]
+}

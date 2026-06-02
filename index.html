@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+    <title>BookWorm Library - Chamba's Premium Study Space</title>
+    
+    <!-- PWA Settings -->
+    <link rel="manifest" href="/manifest.json" />
+    <meta name="theme-color" content="#0F1115" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="BookWorm" />
+    <link rel="apple-touch-icon" href="/icons/icon-192.svg" />
+    <link rel="icon" type="image/svg+xml" href="/icons/icon-192.svg" />
+ 
+    <!-- Splash Screen Styles -->
+    <style>
+      #pwa-splash {
+        position: fixed;
+        inset: 0;
+        z-index: 99999;
+        background-color: #0F1115;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        font-family: system-ui, -apple-system, sans-serif;
+        transition: opacity 0.5s cubic-bezier(0.25, 1, 0.5, 1);
+        user-select: none;
+      }
+      .splash-logo-container {
+        position: relative;
+        width: 100px;
+        height: 100px;
+        background-color: #0A5D78;
+        border-radius: 20px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        box-shadow: 0 10px 30px rgba(10, 93, 120, 0.25);
+        margin-bottom: 24px;
+        animation: pulse-glow 2.5s infinite ease-in-out;
+      }
+      .splash-logo-svg {
+        width: 60px;
+        height: 60px;
+        color: #F5F7F8;
+      }
+      .splash-title {
+        color: #2F9FC4;
+        font-size: 24px;
+        font-weight: 800;
+        letter-spacing: 4px;
+        margin: 0;
+        text-transform: uppercase;
+        text-align: center;
+      }
+      .splash-subtitle {
+        color: #F5F7F8;
+        font-size: 10px;
+        font-weight: 500;
+        letter-spacing: 3px;
+        text-transform: uppercase;
+        margin-top: 8px;
+        margin-bottom: 40px;
+        opacity: 0.8;
+        text-align: center;
+      }
+      .splash-loader-bar {
+        width: 140px;
+        height: 3px;
+        background-color: #151922;
+        border-radius: 10px;
+        overflow: hidden;
+      }
+      .splash-loader-progress {
+        width: 60%;
+        height: 100%;
+        background-color: #137A9C;
+        border-radius: 10px;
+        animation: progress-slide 1.8s infinite cubic-bezier(0.65, 0.05, 0.36, 1);
+      }
+      @keyframes pulse-glow {
+        0%, 100% {
+          transform: scale(1);
+          box-shadow: 0 10px 30px rgba(10, 93, 120, 0.25);
+        }
+        50% {
+          transform: scale(1.04);
+          box-shadow: 0 14px 40px rgba(10, 93, 120, 0.45);
+        }
+      }
+      @keyframes progress-slide {
+        0% {
+          transform: translateX(-100%);
+        }
+        100% {
+          transform: translateX(200%);
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Premium PWA Instant Native Splash Screen -->
+    <div id="pwa-splash">
+      <div class="splash-logo-container">
+        <!-- Replicating the inline SVG logo of BookWorm -->
+        <svg viewBox="0 0 100 100" class="splash-logo-svg" aria-label="BookWorm Logo">
+          <path d="M15 25C15 25 35 15 50 25C65 15 85 25 85 25V75C85 75 65 65 50 75C35 65 15 75 15 75V25Z" fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" />
+          <path d="M50 25V75" stroke="currentColor" stroke-width="7" />
+          <path d="M25 85H75" stroke="currentColor" stroke-width="9" stroke-linecap="round" />
+          <path d="M35 85V75" stroke="currentColor" stroke-width="7" />
+          <path d="M65 85V75" stroke="currentColor" stroke-width="7" />
+        </svg>
+      </div>
+      <h1 class="splash-title">BOOKWORM</h1>
+      <div class="splash-subtitle">Where Curiosity Meets Knowledge</div>
+      <div class="splash-loader-bar">
+        <div class="splash-loader-progress"></div>
+      </div>
+    </div>
+
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+
+    <!-- Gracefully register Service Worker in index.html as fallback or secondary trigger -->
+    <script>
+      if ('serviceWorker' in navigator) {
+        window.addEventListener('load', () => {
+          navigator.serviceWorker.register('/sw.js')
+            .then(reg => console.log('BookWorm service worker registered successfully:', reg.scope))
+            .catch(err => console.error('BookWorm service worker registration failed:', err));
+        });
+      }
+    </script>
+  </body>
+</html>
+

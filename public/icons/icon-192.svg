@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" width="101.5px" height="101.5px">
+  <defs>
+    <radialGradient id="grad" cx="50%" cy="50%" r="50%" fx="30%" fy="30%">
+      <stop offset="0%" stop-color="#333333" />
+      <stop offset="100%" stop-color="#202020" />
+    </radialGradient>
+  </defs>
+  <!-- Background Circle representing visual theme -->
+  <circle cx="96" cy="96" r="92" fill="url(#grad)" stroke="#FFD100" stroke-width="4"/>
+  
+  <!-- Centered BookWorm Vector Shape -->
+  <g transform="translate(48, 48) scale(0.96)" fill="none" stroke="#FFD100" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Opened Book Shape -->
+    <path d="M10 25C10 25 35 12 50 25C65 12 90 25 90 25V75C90 75 65 62 50 75C35 62 10 75 10 75V25Z" fill="none" stroke="#FFEE32" stroke-width="5"/>
+    <path d="M50 25V75" stroke="#FFD100" stroke-width="5"/>
+    
+    <!-- Roman pillar Columns supporting it -->
+    <path d="M22 88H78" stroke="#FFD100" stroke-width="7"/>
+    <path d="M30 88V75" stroke="#FFD100" stroke-width="5"/>
+    <path d="M70 88V75" stroke="#FFD100" stroke-width="5"/>
+    <path d="M50 88V75" stroke="#FFD100" stroke-width="5"/>
+    
+    <!-- Top base plate line -->
+    <path d="M12 75H88" stroke="#FFEE32" stroke-dasharray="none" stroke-width="5" />
+  </g>
+</svg>

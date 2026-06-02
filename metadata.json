@@ -1,0 +1,6 @@
+{
+  "name": "BookWorm Library",
+  "description": "24x7 premium study space and study cabin reservations in Sultanpur, Chamba, Himachal Pradesh.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
